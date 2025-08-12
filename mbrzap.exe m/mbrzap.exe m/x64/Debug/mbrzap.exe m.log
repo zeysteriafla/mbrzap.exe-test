@@ -1,0 +1,3 @@
+﻿  malware.cpp
+C:\Users\lakri\source\repos\mbrzap.exe m\mbrzap.exe m\malware.cpp(155,55): warning C4244: '=': conversion from 'unsigned long' to 'char', possible loss of data
+  mbrzap.exe m.vcxproj -> C:\Users\lakri\source\repos\mbrzap.exe m\x64\Debug\mbrzap.exe m.exe
